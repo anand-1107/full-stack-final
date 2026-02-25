@@ -1,0 +1,152 @@
+.cert-card {
+  background: var(--white);
+  padding: 1.75rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+  border-left: 4px solid transparent;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  animation: fadeIn 0.5s ease, floatGentle 5s ease-in-out infinite;
+}
+
+.cert-card:nth-child(2) {
+  animation-delay: 0s, 0.8s;
+}
+
+.cert-card:nth-child(3) {
+  animation-delay: 0s, 1.6s;
+}
+
+.cert-card:nth-child(4) {
+  animation-delay: 0s, 2.4s;
+}
+
+.cert-card::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+  transition: left 0.5s ease;
+}
+
+.cert-card:hover::after {
+  left: 100%;
+}
+
+.cert-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 4px;
+  background: var(--gradient-primary);
+  transition: width 0.3s ease;
+}
+
+.cert-card:hover::before {
+  width: 6px;
+}
+
+.cert-card:nth-child(3n+1)::before {
+  background: var(--gradient-primary);
+}
+
+.cert-card:nth-child(3n+2)::before {
+  background: var(--gradient-success);
+}
+
+.cert-card:nth-child(3n+3)::before {
+  background: var(--gradient-warning);
+}
+
+.cert-card:nth-child(3n+1) {
+  padding: 1.85rem 1.75rem;
+}
+
+.cert-card:nth-child(3n+2) {
+  padding: 1.75rem 1.9rem;
+}
+
+.cert-card:nth-child(3n+3) {
+  padding: 1.8rem 1.7rem;
+}
+
+.cert-card:hover {
+  transform: translateY(-8px) scale(1.05);
+  box-shadow: 0 16px 35px rgba(37,99,235,0.2);
+}
+
+.cert-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  margin-bottom: 1rem;
+  gap: 1rem;
+}
+
+.cert-header h3 {
+  font-size: 1.15rem;
+  color: var(--text-dark);
+  margin: 0;
+  flex: 1;
+  font-weight: 600;
+}
+
+.status {
+  padding: 0.35rem 0.85rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: transform 0.2s ease;
+}
+
+.cert-card:hover .status {
+  transform: scale(1.05);
+}
+
+.status-valid {
+  background: #D4EDDA;
+  color: #155724;
+}
+
+.status-expiring {
+  background: #FFF3CD;
+  color: #856404;
+}
+
+.status-expired {
+  background: #F8D7DA;
+  color: #721C24;
+}
+
+.organization {
+  color: var(--text-gray);
+  margin-bottom: 1.25rem;
+  font-size: 0.95rem;
+}
+
+.cert-dates {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--medium-gray);
+}
+
+.cert-dates div {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+}
+
+.label {
+  color: var(--text-gray);
+  font-weight: 600;
+}

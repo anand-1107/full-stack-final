@@ -1,0 +1,76 @@
+.admin-dashboard h2 {
+  font-size: 2rem;
+  color: var(--text-dark);
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.admin-subtitle {
+  color: var(--text-gray);
+  margin-bottom: 2.5rem;
+  font-size: 1.05rem;
+}
+
+.admin-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+}
+
+.admin-stat-card {
+  background: var(--white);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  border: 1px solid var(--border-color);
+  transition: all 0.3s;
+}
+
+.admin-stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}
+
+.admin-stat-card.blue {
+  border-left: 4px solid var(--primary-blue);
+}
+
+.admin-stat-card.green {
+  border-left: 4px solid var(--success);
+}
+
+.admin-stat-card.red {
+  border-left: 4px solid var(--danger);
+}
+
+.admin-stat-card.orange {
+  border-left: 4px solid var(--warning);
+}
+
+.admin-stat-icon {
+  font-size: 3rem;
+}
+
+.admin-stat-content h3 {
+  font-size: 0.9rem;
+  color: var(--text-gray);
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.admin-stat-value {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .admin-stats-grid {
+    grid-template-columns: 1fr;
+  }
+}
